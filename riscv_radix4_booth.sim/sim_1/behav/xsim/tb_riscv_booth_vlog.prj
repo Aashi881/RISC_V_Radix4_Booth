@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../riscv_radix4_booth.srcs/sources_1/new/control_unit.v" \
+"../../../../riscv_radix4_booth.srcs/sources_1/new/radix4_booth_multiplier.v" \
+"../../../../riscv_radix4_booth.srcs/sources_1/new/top_riscv.v" \
+"../../../../riscv_radix4_booth.srcs/sim_1/new/tb_riscv_booth.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
